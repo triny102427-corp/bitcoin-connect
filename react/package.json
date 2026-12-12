@@ -31,11 +31,15 @@
     "@getalby/bitcoin-connect": "^3.12.3"
   },
   "devDependencies": {
+    "@webbtc/webln-types": "^2.1.0",
+    "axios": "^1.7.9",
     "@types/react": "^18.2.21",
     "dts-bundle-generator": "^9.5.1",
     "microbundle": "^0.15.1"
   },
   "peerDependencies": {
+    "@webbtc/webln-types": "^2.1.0",
+    "axios": "^1.7.9",
     "react": ">=18.2.0"
   }
 }
